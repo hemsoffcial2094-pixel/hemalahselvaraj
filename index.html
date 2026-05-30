@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Hemalah Selvaraj - Creative Developer | Portfolio. Exploring clean digital design, AI tools, and full-stack engineering with modern styling and dark futuristic layouts.">
+    <meta name="keywords" content="Hemalah Selvaraj, Portfolio, Creative Developer, Python, JavaScript, CSS, HTML, AI Tools, Developer Portfolio">
+    <meta name="author" content="Hemalah Selvaraj">
+    <title>Hemalah Selvaraj | Creative Developer</title>
+    <!-- Google Fonts: Poppins (Clean Sans-Serif) & Share Tech Mono (Futuristic Tech) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;900&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    
+    <!-- Link to custom stylesheets -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Interactive Anti-Gravity Cursor Glow Spotlight -->
+    <div class="cursor-glow" id="cursor-glow"></div>
+
+    <!-- Dynamic Cybernetic Background Grid -->
+    <div class="cyber-grid"></div>
+    <div class="ambient-glow bg-glow-1"></div>
+    <div class="ambient-glow bg-glow-2"></div>
+
+    <!-- Futuristic Top Navigation Bar -->
+    <header class="navbar">
+        <div class="navbar-container">
+            <a href="#home" class="logo">
+                <span class="logo-symbol">&lt;</span>
+                <span class="logo-text">H.SELVARAJ</span>
+                <span class="logo-symbol">/&gt;</span>
+            </a>
+            
+            <nav class="nav-menu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <button class="mobile-toggle" aria-label="Toggle navigation menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <canvas id="hero-particles" class="hero-canvas"></canvas>
+            <div class="hero-content">
+                <div class="hero-hud-decorator">
+                    <span class="hud-line"></span>
+                    <span class="hud-tag">SYSTEM_INIT_OK</span>
+                    <span class="hud-line"></span>
+                </div>
+                <h1 class="hero-title">Hemalah Selvaraj</h1>
+                <h2 class="hero-subtitle">Creative Developer <span class="divider">|</span> Portfolio</h2>
+                <p class="hero-tagline">Building clean and modern digital experiences</p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary btn-glow">
+                        <span>Explore My Work</span>
+                        <svg class="btn-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 5V19M12 19L5 12M12 19L19 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-scroll-indicator">
+                <a href="#about" aria-label="Scroll Down">
+                    <span class="mouse-icon">
+                        <span class="mouse-wheel"></span>
+                    </span>
+                </a>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="about sec-padding reveal">
+            <div class="container">
+                <h2 class="section-title">
+                    <span class="title-tag">// 01.</span> About Me
+                </h2>
+                
+                <div class="about-grid">
+                    <!-- Column 1: Narrative -->
+                    <div class="about-narrative">
+                        <p class="about-intro">
+                            Hello! I am a passionate developer committed to coding functional systems and designing elegant digital experiences.
+                        </p>
+                        <p class="about-description">
+                            My journey is driven by an intense curiosity about how modern technologies construct the interfaces we interact with daily. I have a keen interest in programming, experimenting with modern AI-assisted workflows, and adapting to the fast-evolving tech landscape.
+                        </p>
+                        <p class="about-description">
+                            I thrive at the intersection of logical development and clean aesthetic design. I specialize in parsing intricate requirements and translating them into robust, clean-coded interfaces that are intuitive and fully accessible.
+                        </p>
+                        <div class="about-status-box">
+                            <span class="status-indicator"></span>
+                            <span class="status-text">Open for creative assignments & collaborative learning</span>
+                        </div>
+                    </div>
+
+                    <!-- Column 2: Cyber Terminal Card -->
+                    <div class="about-terminal-card card-glow">
+                        <div class="terminal-header">
+                            <div class="terminal-buttons">
+                                <span class="btn-dot close"></span>
+                                <span class="btn-dot minimize"></span>
+                                <span class="btn-dot expand"></span>
+                            </div>
+                            <div class="terminal-title">hselvaraj@developer:~</div>
+                        </div>
+                        <div class="terminal-body font-mono">
+                            <div class="terminal-line"><span class="prompt">guest@hselvaraj:~$</span> cat developer_profile.json</div>
+                            <div class="terminal-output">
+<pre class="json-code">
+{
+  <span class="json-key">"name"</span>: <span class="json-val">"Hemalah Selvaraj"</span>,
+  <span class="json-key">"status"</span>: <span class="json-val">"Student & Creative Developer"</span>,
+  <span class="json-key">"interests"</span>: [
+    <span class="json-val">"Web Programming"</span>,
+    <span class="json-val">"AI Integrations & Prompts"</span>,
+    <span class="json-val">"Human-Centered UI Design"</span>
+  ],
+  <span class="json-key">"philosophy"</span>: <span class="json-val">"Clean architecture meets modern code."</span>,
+  <span class="json-key">"learning"</span>: <span class="json-val">"Always upgrading skills, mastering automation"</span>
+}</pre>
+                            </div>
+                            <div class="terminal-line"><span class="prompt">guest@hselvaraj:~$</span> <span class="cursor">_</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills sec-padding reveal">
+            <div class="container">
+                <h2 class="section-title">
+                    <span class="title-tag">// 02.</span> Technical Skills
+                </h2>
+                <p class="section-subtitle">
+                    A summary of the core scripting languages, layout architectures, creative libraries, and generative AI tools in my workflow.
+                </p>
+
+                <div class="skills-grid">
+                    <!-- Skill Card 1: Python -->
+                    <div class="skill-card hover-glow">
+                        <div class="skill-icon-wrapper">
+                            <!-- Python Custom SVG Icon -->
+                            <svg class="skill-icon" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M11.922 0C5.642 0 6.002 2.72 6.002 2.72L6.012 5.56H11.962V6.4H3.592C3.592 6.4 0 6.78 0 12.38C0 17.98 3.12 18.24 3.12 18.24H5.022V15.54C5.022 15.54 4.882 12.18 8.352 12.18H11.972V11.23H18.282C18.282 11.23 21.042 11.16 21.042 5.09C21.042 -0.98 18.2 0 18.2 0H11.922ZM8.112 1.62C8.712 1.62 9.212 2.12 9.212 2.72C9.212 3.32 8.712 3.82 8.112 3.82C7.512 3.82 7.012 3.32 7.012 2.72C7.012 2.12 7.512 1.62 8.112 1.62ZM12.038 24C18.318 24 17.958 21.28 17.958 21.28L17.948 18.44H11.998V17.6H20.368C20.368 17.6 23.96 17.22 23.96 11.62C23.96 6.02 20.84 5.76 20.84 5.76H18.938V8.46C18.938 8.46 19.078 11.82 15.608 11.82H11.988V12.77H5.678C5.678 12.77 2.918 12.84 2.918 18.91C2.918 24.98 5.76 24 5.76 24H12.038ZM15.848 22.38C15.248 22.38 14.748 21.88 14.748 21.28C14.748 20.68 15.248 20.18 15.848 20.18C16.448 20.18 16.948 20.68 16.948 21.28C16.948 21.88 16.448 22.38 15.848 22.38Z"/>
+                            </svg>
+                        </div>
+                        <h3>Python</h3>
+                        <p>Core programming language used for script automation, data structure design, and solving complex programming exercises.</p>
+                        <div class="skill-rating"><div class="rating-fill" style="width: 85%;"></div></div>
+                    </div>
+
+                    <!-- Skill Card 2: JavaScript -->
+                    <div class="skill-card hover-glow">
+                        <div class="skill-icon-wrapper">
+                            <!-- JS SVG Icon -->
+                            <svg class="skill-icon" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M0 0H24V24H0V0ZM22.034 18.196C21.859 16.899 21.036 15.932 19.227 15.932C17.65 15.932 16.791 16.738 16.591 17.828C16.37 19.046 17.07 19.822 18.57 20.478C20.25 21.205 22.034 21.737 22.034 23.702C22.034 25.433 20.59 26.541 18.498 26.541C16.3 26.541 14.995 25.452 14.774 23.364H17.202C17.382 24.364 17.982 24.965 18.599 24.965C19.349 24.965 19.92 24.582 19.92 23.829C19.92 23.012 19.225 22.617 17.72 21.962C15.65 21.077 14.349 20.301 14.349 18.23C14.349 16.438 15.753 15.177 17.965 15.177C20.088 15.177 21.572 16.143 21.91 18.196H22.034ZM9.67 15.177H12.164V25.263C12.164 27.279 11.002 28 9.07 28C7.309 28 6.275 27.18 6.002 25.328H8.431C8.611 26.241 8.948 26.541 9.531 26.541C10.021 26.541 10.364 26.241 10.364 25.263V15.177H9.67Z" transform="scale(0.8) translate(3, -2)"/>
+                            </svg>
+                        </div>
+                        <h3>JavaScript</h3>
+                        <p>Leveraging modern ES6+ paradigms to program dynamic DOM behaviors, asynchronous fetch sequences, and mini-applications.</p>
+                        <div class="skill-rating"><div class="rating-fill" style="width: 80%;"></div></div>
+                    </div>
+
+                    <!-- Skill Card 3: HTML & CSS -->
+                    <div class="skill-card hover-glow">
+                        <div class="skill-icon-wrapper">
+                            <!-- HTML/CSS Mix Icon SVG -->
+                            <svg class="skill-icon" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.565-2.438L1.5 0zm17.07 8.355H7.72l.228 2.562h10.4l-.57 6.425L12 18.66l-5.778-1.318-.344-3.87h2.518l.18 2.023L12 16.22l3.424-.725.326-3.66H6.185L5.474 4.09h13.25l-.154 4.265z"/>
+                            </svg>
+                        </div>
+                        <h3>HTML & CSS</h3>
+                        <p>Constructing standard, highly accessible, semantic HTML hierarchies styled with advanced responsive CSS Grids and custom Flexbox layers.</p>
+                        <div class="skill-rating"><div class="rating-fill" style="width: 90%;"></div></div>
+                    </div>
+
+                    <!-- Skill Card 4: AI Tools -->
+                    <div class="skill-card hover-glow">
+                        <div class="skill-icon-wrapper">
+                            <!-- Futuristic Neural Net/AI Node SVG -->
+                            <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="3"/>
+                                <circle cx="12" cy="4" r="2"/>
+                                <circle cx="12" cy="20" r="2"/>
+                                <circle cx="4" cy="12" r="2"/>
+                                <circle cx="20" cy="12" r="2"/>
+                                <path d="M12 6v3M12 15v3M6 12h3M15 12h3"/>
+                                <path d="M6.5 6.5l2 2M15.5 15.5l2 2M17.5 6.5l-2 2M8.5 15.5l-2 2"/>
+                            </svg>
+                        </div>
+                        <h3>AI & Prompt Engineering</h3>
+                        <p>Synthesizing code solutions and optimizing layout pipelines through highly disciplined prompt engineering models (Gemini, ChatGPT).</p>
+                        <div class="skill-rating"><div class="rating-fill" style="width: 95%;"></div></div>
+                    </div>
+
+                    <!-- Skill Card 5: Creative Skills -->
+                    <div class="skill-card hover-glow">
+                        <div class="skill-icon-wrapper">
+                            <!-- Design / Creativity SVG -->
+                            <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z"/>
+                                <path d="M12 6V12L16 14"/>
+                                <circle cx="7.5" cy="10.5" r="1.5" fill="currentColor"/>
+                                <circle cx="16.5" cy="10.5" r="1.5" fill="currentColor"/>
+                                <path d="M8 16.5C9.5 18 14.5 18 16 16.5" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <h3>Creative Design</h3>
+                        <p>Ideating beautiful user flow journeys, custom high-contrast palettes, professional layouts, and engaging micro-interactions.</p>
+                        <div class="skill-rating"><div class="rating-fill" style="width: 85%;"></div></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects sec-padding reveal">
+            <div class="container">
+                <h2 class="section-title">
+                    <span class="title-tag">// 03.</span> Featured Projects
+                </h2>
+                <p class="section-subtitle">
+                    A demonstration of practical design, integration scripts, and digital interfaces I have built.
+                </p>
+
+                <div class="projects-grid">
+                    <!-- Project 1: Portfolio -->
+                    <article class="project-card card-glow">
+                        <div class="project-visual">
+                            <div class="project-overlay"></div>
+                            <div class="project-tags">
+                                <span class="tag">HTML5</span>
+                                <span class="tag">CSS3</span>
+                                <span class="tag">Vanilla JS</span>
+                                <span class="tag">AI-Assisted</span>
+                            </div>
+                            <!-- Creative CSS-coded graphic to avoid blank space -->
+                            <div class="visual-placeholder">
+                                <div class="glitch-text" data-text="PORTFOLIO.V1">PORTFOLIO.V1</div>
+                                <div class="scanline"></div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Personal Portfolio Website</h3>
+                            <p class="project-description">
+                                A cutting-edge digital showcase engineered with advanced AI pair-programming pipelines. Features optimized CSS grids, a custom responsive mobile workflow, semantic accessibility models, and micro-interaction visual structures.
+                            </p>
+                            <div class="project-links">
+                                <a href="#home" class="project-link-btn">
+                                    <span>Live Preview</span>
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="link-arrow">
+                                        <line x1="7" y1="17" x2="17" y2="7"></line>
+                                        <polyline points="7 7 17 7 17 17"></polyline>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 2: JS Mini Projects -->
+                    <article class="project-card card-glow">
+                        <div class="project-visual">
+                            <div class="project-overlay"></div>
+                            <div class="project-tags">
+                                <span class="tag">ES6+ JavaScript</span>
+                                <span class="tag">DOM Manipulation</span>
+                                <span class="tag">REST API</span>
+                            </div>
+                            <div class="visual-placeholder code-graphic">
+                                <div class="console-box">
+                                    <span class="green">&gt;</span> <span class="yellow">run</span> <span class="white">mini_apps.js</span>
+                                    <br>
+                                    <span class="gray">STATUS: COMPILED</span>
+                                </div>
+                                <div class="scanline"></div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">JavaScript Mini Projects</h3>
+                            <p class="project-description">
+                                A clean sandbox dashboard featuring utility modules: interactive digital clock arrays, responsive arithmetic calculation systems, real-time input parsers, and custom game logic routines demonstrating modular DOM interaction paradigms.
+                            </p>
+                            <div class="project-links">
+                                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="project-link-btn">
+                                    <span>Code Repository</span>
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="link-arrow">
+                                        <line x1="7" y1="17" x2="17" y2="7"></line>
+                                        <polyline points="7 7 17 7 17 17"></polyline>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact sec-padding reveal">
+            <div class="container">
+                <h2 class="section-title">
+                    <span class="title-tag">// 04.</span> Contact
+                </h2>
+                <p class="section-subtitle">
+                    Feel free to reach out. I am open to discussing new opportunities, academic projects, or collaborative developer networks.
+                </p>
+
+                <div class="contact-grid">
+                    <!-- Column 1: Info Panels -->
+                    <div class="contact-info-container">
+                        <!-- Email Card -->
+                        <div class="info-card hover-glow">
+                            <div class="info-icon-wrapper">
+                                <svg class="info-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                    <polyline points="22,6 12,13 2,6"/>
+                                </svg>
+                            </div>
+                            <div class="info-details">
+                                <span class="info-label">Email</span>
+                                <a href="mailto:Hemalah.biz1202@gmail.com" class="info-value">Hemalah.biz1202@gmail.com </a>
+                            </div>
+                        </div>
+
+                        <!-- Phone Card -->
+                        <div class="info-card hover-glow">
+                            <div class="info-icon-wrapper">
+                                <svg class="info-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                                </svg>
+                            </div>
+                            <div class="info-details">
+                                <span class="info-label">Phone</span>
+                                <a href="tel:+91 7904373485" class="info-value">+91 7904373485</a>
+                            </div>
+                        </div>
+
+                        <!-- LinkedIn Card -->
+                        <div class="info-card hover-glow">
+                            <div class="info-icon-wrapper">
+                                <svg class="info-icon" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                                </svg>
+                            </div>
+                            <div class="info-details">
+                                <span class="info-label">LinkedIn</span>
+                                <a href="https://linkedin.com/in/hemalah-selvaraj" target="_blank" rel="noopener noreferrer" class="info-value">linkedin.com/in/hemalah-selvaraj</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Column 2: Stylized Working Form -->
+                    <div class="contact-form-container card-glow">
+                        <form id="portfolio-contact-form" class="contact-form">
+                            <div class="form-group">
+                                <input type="text" id="name" name="name" required placeholder=" ">
+                                <label for="name">Your Name</label>
+                                <span class="form-focus-border"></span>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="email" name="email" required placeholder=" ">
+                                <label for="email">Email Address</label>
+                                <span class="form-focus-border"></span>
+                            </div>
+                            <div class="form-group">
+                                <input type="text" id="subject" name="subject" required placeholder=" ">
+                                <label for="subject">Subject</label>
+                                <span class="form-focus-border"></span>
+                            </div>
+                            <div class="form-group">
+                                <textarea id="message" name="message" rows="5" required placeholder=" "></textarea>
+                                <label for="message">Message</label>
+                                <span class="form-focus-border"></span>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-submit btn-glow">
+                                <span>Transmit Message</span>
+                                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <line x1="22" y1="2" x2="11" y2="13"/>
+                                    <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+                                </svg>
+                            </button>
+                        </form>
+                        <div class="form-status" id="form-status"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <p class="copyright">&copy; 2026 Hemalah Selvaraj. All rights reserved.</p>
+            <p class="signature">Engineered with Passion & AI systems.</p>
+        </div>
+    </footer>
+
+    <!-- Core Scripting -->
+    <script src="script.js"></script>
+</body>
+</html>
